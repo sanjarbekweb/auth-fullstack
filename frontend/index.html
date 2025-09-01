@@ -1,0 +1,76 @@
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <link rel="stylesheet" href="./src/google.css">
+  <link rel="stylesheet" href="./src/style.css">
+
+</head>
+
+<body>
+
+  <!-- Login Section -->
+  <section id="login-section">
+    <div class="login-container">
+      <h2 id="login-title">Login</h2>
+      <form id="login-form">
+        <div class="login-input-group">
+          <label for="login-email" id="login-email-label">Email</label>
+          <input type="email" id="login-email" class="login-input" required>
+        </div>
+        <div class="login-input-group">
+          <label for="login-password" id="login-password-label">Password</label>
+          <input type="password" id="login-password" class="login-input" required>
+        </div>
+        <button type="submit" id="login-submit-btn" class="login-btn">Login</button>
+      </form>
+      <p id="login-switch-text">Don't have an account? <a href="#" id="login-switch-link">Sign Up</a></p>
+    </div>
+  </section>
+
+  <!-- Sign Up Section -->
+  <section id="signup-section">
+    <div class="signup-container">
+      <h2 id="signup-title">Sign Up</h2>
+      <form id="signup-form">
+        <div class="signup-input-group">
+          <label for="signup-name" id="signup-name-label">Full Name</label>
+          <input type="text" id="signup-name" class="signup-input" required>
+        </div>
+        <div class="signup-input-group">
+          <label for="signup-email" id="signup-email-label">Email</label>
+          <input type="email" id="signup-email" class="signup-input" required>
+        </div>
+        <div class="signup-input-group">
+          <label for="signup-password" id="signup-password-label">Password</label>
+          <input type="password" id="signup-password" class="signup-input" required>
+        </div>
+        <div class="signup-input-group">
+          <label for="signup-confirm-password" id="signup-confirm-password-label">Confirm Password</label>
+          <input type="password" id="signup-confirm-password" class="signup-input" required>
+        </div>
+        <button type="submit" id="signup-submit-btn" class="signup-btn">Sign Up</button>
+      </form>
+      <p id="signup-switch-text">Already have an account? <a href="#" id="signup-switch-link">Login</a></p>
+    </div>
+  </section>
+  <script>
+    document.getElementById("login-switch-link").addEventListener("click", function (e) {
+      e.preventDefault()
+      document.getElementById("login-section").style.display = "none"
+      document.getElementById("signup-section").style.display = "flex"
+    })
+
+    document.getElementById("signup-switch-link").addEventListener("click", function (e) {
+      e.preventDefault()
+      document.getElementById("signup-section").style.display = "none"
+      document.getElementById("login-section").style.display = "flex"
+    });
+
+  </script>
+  <script src="./src/main.js" type="module"></script>
+</body>
+
+</html>
